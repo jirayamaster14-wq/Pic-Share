@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PicShare — Share Your Moments</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23E1306C'/><circle cx='50' cy='50' r='22' fill='none' stroke='white' stroke-width='8'/><circle cx='72' cy='28' r='7' fill='white'/></svg>">
+<script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+</head>
+<body>
+<div id="auth-screen" class="auth-wrap hidden">
+  <div class="auth-card">
+    <div class="logo">📸 Pic<span>Share</span></div>
+    <p class="tagline">Share your moments with the world</p>
+    <div id="auth-forms"></div>
+  </div>
+  <div class="auth-side"><div class="auth-side-inner"><h2>Connect • Create • Inspire</h2><p>Photos, Reels, Stories, DMs & more — all in one beautiful app.</p><div class="feat-list"><div>🔥 Trending Explore</div><div>🎬 Full-screen Reels</div><div>💬 Real-time Chat</div><div>📖 24h Stories</div></div></div></div>
+</div>
+
+<div id="app" class="hidden">
+  <aside class="sidebar">
+    <div class="logo small">📸 Pic<span>Share</span></div>
+    <nav id="side-nav"></nav>
+    <div class="side-footer"><button id="theme-btn" class="nav-item">🌙 Dark mode</button><button id="logout-btn" class="nav-item">🚪 Logout</button></div>
+  </aside>
+  <header class="topbar"><div class="logo small">📸 Pic<span>Share</span></div><div class="top-actions"><button id="notif-bell" class="icon-btn">🔔<span id="notif-count" class="badge hidden"></span></button><button id="theme-btn-m" class="icon-btn">🌙</button></div></header>
+  <main id="view"></main>
+  <nav class="bottomnav" id="bottom-nav"></nav>
+</div>
+
+<div id="modal-root"></div>
+<div id="story-viewer-root"></div>
+<div id="toast-root"></div>
+<script src="app.js"></script>
+</body>
+</html>
